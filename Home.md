@@ -19,9 +19,9 @@ Infornito developed in Python 3.x and has as purpose extract all forensic intere
 - [Usage](#usage)
   - [Profiles](https://github.com/globecyber/Infornito/wiki/Profiles)
   - [History](https://github.com/globecyber/Infornito/wiki/History)
-  - [Downloads](#https://github.com/globecyber/Infornito/wiki/Downloads)
-  - [Fingerprint](#https://github.com/globecyber/Infornito/wiki/Fingerprint)
-  - [Export](#https://github.com/globecyber/Infornito/wiki/Export)
+  - [Downloads](https://github.com/globecyber/Infornito/wiki/Downloads)
+  - [Fingerprint](https://github.com/globecyber/Infornito/wiki/Fingerprint)
+  - [Export](https://github.com/globecyber/Infornito/wiki/Export)
 
 ## Installation
 ```bash
