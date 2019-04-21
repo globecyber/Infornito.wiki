@@ -1,0 +1,1 @@
+[GPL](LICENSE) © [GlobeCyber](https://globecyber.com)
